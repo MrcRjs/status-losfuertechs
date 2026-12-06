@@ -4,17 +4,17 @@
     "url": "$PLEX_BASE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "plex",
-    "status": "down",
-    "uptime": "97.40%",
-    "uptimeDay": "93.12%",
-    "uptimeWeek": "91.17%",
-    "uptimeMonth": "90.28%",
-    "uptimeYear": "97.40%",
-    "time": 246,
-    "timeDay": 332,
-    "timeWeek": 315,
-    "timeMonth": 255,
-    "timeYear": 246,
+    "status": "up",
+    "uptime": "97.21%",
+    "uptimeDay": "70.53%",
+    "uptimeWeek": "88.41%",
+    "uptimeMonth": "89.54%",
+    "uptimeYear": "97.21%",
+    "time": 247,
+    "timeDay": 320,
+    "timeWeek": 312,
+    "timeMonth": 256,
+    "timeYear": 247,
     "dailyMinutesDown": {
       "2026-11-17": 924,
       "2026-11-21": 544,
@@ -25,7 +25,7 @@
       "2026-11-29": 634,
       "2026-11-28": 172,
       "2026-12-04": 274,
-      "2026-12-06": 99
+      "2026-12-06": 424
     }
   },
   {
