@@ -4,15 +4,15 @@
     "url": "$PLEX_BASE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "plex",
-    "status": "down",
-    "uptime": "97.47%",
-    "uptimeDay": "79.50%",
-    "uptimeWeek": "97.07%",
-    "uptimeMonth": "90.46%",
-    "uptimeYear": "97.47%",
+    "status": "up",
+    "uptime": "97.36%",
+    "uptimeDay": "65.58%",
+    "uptimeWeek": "95.08%",
+    "uptimeMonth": "90.00%",
+    "uptimeYear": "97.36%",
     "time": 247,
-    "timeDay": 282,
-    "timeWeek": 296,
+    "timeDay": 278,
+    "timeWeek": 293,
     "timeMonth": 260,
     "timeYear": 247,
     "dailyMinutesDown": {
@@ -24,7 +24,7 @@
       "2026-11-26": 263,
       "2026-11-29": 634,
       "2026-11-28": 172,
-      "2026-12-07": 295
+      "2026-12-07": 496
     }
   },
   {
@@ -32,22 +32,22 @@
     "url": "$SIRIUS_BASE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "sirius",
-    "status": "down",
-    "uptime": "99.11%",
-    "uptimeDay": "92.85%",
-    "uptimeWeek": "98.98%",
-    "uptimeMonth": "97.37%",
-    "uptimeYear": "99.11%",
-    "time": 324,
-    "timeDay": 0,
-    "timeWeek": 761,
-    "timeMonth": 858,
-    "timeYear": 324,
+    "status": "up",
+    "uptime": "98.99%",
+    "uptimeDay": "78.93%",
+    "uptimeWeek": "96.99%",
+    "uptimeMonth": "96.91%",
+    "uptimeYear": "98.99%",
+    "time": 323,
+    "timeDay": 172,
+    "timeWeek": 677,
+    "timeMonth": 834,
+    "timeYear": 323,
     "dailyMinutesDown": {
       "2026-11-05": 312,
       "2026-11-17": 417,
       "2026-11-24": 633,
-      "2026-12-07": 103
+      "2026-12-07": 303
     }
   }
 ]
