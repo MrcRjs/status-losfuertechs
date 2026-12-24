@@ -1,7 +1,7 @@
 url: $PLEX_BASE
-status: down
-code: 403
-responseTime: 302
-lastUpdated: 2026-12-24T05:57:19.455Z
+status: up
+code: 401
+responseTime: 276
+lastUpdated: 2026-12-24T13:19:56.790Z
 startTime: 2026-08-14T08:39:51.525Z
 generator: Upptime <https://github.com/upptime/upptime>
